@@ -2,6 +2,9 @@
 
 .legal-page {
   background: #fff;
+  font-size: 20px;
+  line-height: 1.55;
+  color: #000;
 }
 
 .content-col--full {
@@ -87,12 +90,22 @@
   color: #000;
 }
 
+.f-header.f-header-26 {
+  font-size: 26px;
+  line-height: 1.23;
+}
+
 .f-header-26 {
   font-size: 26px;
 }
 
 .f-header-36 {
   font-size: 36px;
+}
+
+.f-header.f-header-36 {
+  font-size: 36px;
+  line-height: 1.23;
 }
 
 .f-subheader {
@@ -103,6 +116,10 @@
 }
 
 .f-subheader-sm {
+  font-size: 14px;
+}
+
+.f-subheader.f-subheader-sm {
   font-size: 14px;
 }
 
@@ -129,10 +146,15 @@
 
 .f-text {
   font-family: 'Open Sans', Roboto, 'Gilroy', sans-serif;
-  font-size: 16px;
+  font-size: inherit;
   font-weight: 300;
-  line-height: 1.4;
-  color: #333;
+  line-height: 1.55;
+  color: #000;
+}
+
+.f-text.text-normal {
+  font-size: inherit;
+  line-height: 1.55;
 }
 
 .f-text p {
@@ -165,15 +187,32 @@
   }
 }
 
+@media (max-width: 1200px) {
+  .legal-page {
+    font-size: 18px;
+  }
+
+  .legal-page .f-header.f-header-36 {
+    font-size: 32px;
+  }
+}
+
 @media (max-width: 640px) {
+  .legal-page {
+    font-size: 16px;
+  }
+
+  .legal-page .f-header.f-header-26,
   .legal-page .f-header-26 {
     font-size: 26px;
   }
 
+  .legal-page .f-header.f-header-36,
   .legal-page .f-header-36 {
     font-size: 28px;
   }
 
+  .legal-page .f-subheader.f-subheader-sm,
   .legal-page .f-subheader-sm {
     font-size: 10px;
   }

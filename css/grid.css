@@ -44,6 +44,9 @@
 /* Мобильная вёрстка (≤1020): col-md-4 + offset-4 на планшете, 100% на телефоне */
 .content-col {
   width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+  box-sizing: border-box;
 }
 
 @media (min-width: 992px) and (max-width: 1020px) {
@@ -117,6 +120,41 @@
   .container--mobile-hero .content-col {
     width: 100%;
     margin-left: 0;
+    float: none;
+  }
+
+  .june-page .container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .june-page .view-mobile.section--gray .content-col:not(.content-col--full),
+  .june-page .view-mobile.section--faq .content-col {
+    background: #fff;
+    border-radius: 20px;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .june-page .section--course-cards .container,
+  .june-page .section--cards .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .june-page .section--course-cards .row,
+  .june-page .section--cards .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .june-page .section--course-cards .content-col,
+  .june-page .section--cards .content-col {
+    width: 100%;
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0;
     float: none;
   }
 }

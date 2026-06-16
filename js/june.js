@@ -9,6 +9,15 @@
     return n < 10 ? '0' + n : String(n);
   }
 
+  function daysLabel(n) {
+    var mod10 = n % 10;
+    var mod100 = n % 100;
+    if (mod100 >= 11 && mod100 <= 14) return 'ДНЕЙ';
+    if (mod10 === 1) return 'ДЕНЬ';
+    if (mod10 >= 2 && mod10 <= 4) return 'ДНЯ';
+    return 'ДНЕЙ';
+  }
+
   function updateCountdowns() {
     var now = Date.now();
     var diff = Math.max(0, FINISH - now);
@@ -17,12 +26,21 @@
     var hours = Math.floor((totalSec % 86400) / 3600);
     var mins = Math.floor((totalSec % 3600) / 60);
     var secs = totalSec % 60;
+    var timeHtml =
+      '<span class="countdown-hours">' + pad(hours) + '</span>' +
+      '<span class="countdown-sep">:</span>' +
+      '<span class="countdown-minutes">' + pad(mins) + '</span>' +
+      '<span class="countdown-sep">:</span>' +
+      '<span class="countdown-seconds">' + pad(secs) + '</span>';
 
     document.querySelectorAll('[data-countdown]').forEach(function (el) {
-      if (days > 0) {
-        el.textContent = days + '  дней  ' + pad(hours) + ':' + pad(mins) + ':' + pad(secs);
+      if (days > 1) {
+        el.innerHTML =
+          '<span class="countdown-days">' + days + '</span> ' +
+          '<span class="countdown-days-label">' + daysLabel(days) + '</span> ' +
+          timeHtml;
       } else {
-        el.textContent = pad(hours) + ':' + pad(mins) + ':' + pad(secs);
+        el.innerHTML = timeHtml;
       }
     });
   }
@@ -348,5 +366,5 @@
   initOrderModal();
   initForm();
   initLeadPopup();
-  initStickyBar();
+  // initStickyBar();
 })();

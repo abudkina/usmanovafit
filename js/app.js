@@ -263,22 +263,15 @@
     }, 5 * 60 * 1000);
   }
 
-  function initHashScroll() {
-    if (window.location.hash) {
-      var target = document.querySelector(window.location.hash);
-      if (target) {
-        setTimeout(function () {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 100);
-      }
-    }
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    window.scrollTo(0, 0);
     renderPrograms();
     renderFaq();
     initScrollButtons();
     initLiveCounter();
-    initHashScroll();
   });
 })();
