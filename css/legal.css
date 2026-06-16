@@ -1,0 +1,445 @@
+/* Legal / text pages — GetCourse bld01 layout */
+
+.legal-page {
+  background: #fff;
+}
+
+.content-col--full {
+  width: 100% !important;
+  margin-left: 0 !important;
+  float: none !important;
+}
+
+.legal-main {
+  min-height: 60vh;
+}
+
+.legal-section {
+  padding: 45px 0 60px;
+}
+
+.legal-page--standard .legal-section--head {
+  padding: 45px 0 0;
+}
+
+.legal-page--standard .legal-section--body {
+  padding: 0 0 60px;
+}
+
+.legal-col {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (min-width: 992px) {
+  .legal-col {
+    float: left;
+    width: 83.3333%;
+    margin-left: 8.3333%;
+  }
+}
+
+.legal-header-col,
+.legal-body-col {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (min-width: 992px) {
+  .legal-page--standard .legal-header-col,
+  .legal-page--compact .legal-header-col {
+    float: left;
+    width: 66.6667%;
+    margin-left: 16.6667%;
+  }
+}
+
+.legal-page--oferta .legal-title {
+  margin-bottom: 50px;
+}
+
+.legal-page--standard .legal-title,
+.legal-page--compact .legal-title {
+  margin-bottom: 25px;
+}
+
+.legal-text-block {
+  margin-bottom: 25px;
+}
+
+.legal-text-block:last-child {
+  margin-bottom: 0;
+}
+
+.legal-title h2,
+.legal-title h3,
+.legal-title p {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.f-header {
+  font-family: Roboto, 'Gilroy', sans-serif;
+  font-weight: 700;
+  line-height: 1.23;
+  color: #000;
+}
+
+.f-header-26 {
+  font-size: 26px;
+}
+
+.f-header-36 {
+  font-size: 36px;
+}
+
+.f-subheader {
+  font-family: Roboto, 'Gilroy', sans-serif;
+  font-weight: 600;
+  line-height: 1.23;
+  color: #000;
+}
+
+.f-subheader-sm {
+  font-size: 14px;
+}
+
+.f-text-transform-uppercase {
+  text-transform: uppercase;
+}
+
+.f-subheader h2,
+.f-subheader h3,
+.f-subheader p {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.legal-section-block .f-subheader {
+  margin-bottom: 25px;
+}
+
+.legal-section-block .f-text {
+  margin-bottom: 25px;
+}
+
+.f-text {
+  font-family: 'Open Sans', Roboto, 'Gilroy', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.4;
+  color: #333;
+}
+
+.f-text p {
+  margin: 0 0 12px;
+}
+
+.f-text strong {
+  font-weight: 700;
+}
+
+.f-text ul {
+  margin: 0 0 12px;
+  padding-left: 24px;
+}
+
+.f-text li {
+  margin-bottom: 6px;
+}
+
+.f-text a {
+  color: #337ab7;
+  text-decoration: underline;
+}
+
+@media (min-width: 1021px) {
+  .legal-section,
+  .legal-page--standard .legal-section--head,
+  .legal-page--compact .legal-section {
+    padding-top: 60px;
+  }
+}
+
+@media (max-width: 640px) {
+  .legal-page .f-header-26 {
+    font-size: 26px;
+  }
+
+  .legal-page .f-header-36 {
+    font-size: 28px;
+  }
+
+  .legal-page .f-subheader-sm {
+    font-size: 10px;
+  }
+}
+
+/* Contact page */
+.contact-page-body {
+  background: #fff;
+  overflow-x: hidden;
+}
+
+.contact-main {
+  position: relative;
+  min-height: 100vh;
+}
+
+.contact-logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  display: block;
+}
+
+.contact-logo img {
+  height: 50px;
+  width: auto;
+}
+
+.contact-page {
+  padding: 80px 0 60px;
+}
+
+.main-page-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.contact-widgets {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  transform: translateY(-50%);
+  box-shadow: -2px 0 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-widgets__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  border-top: 1px solid #e8e8e8;
+}
+
+.contact-widgets__item:first-child {
+  border-top: none;
+}
+
+.contact-widgets__item img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.gc-account-logo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  margin: 0 0 20px;
+  box-sizing: border-box;
+}
+
+.gc-account-logo img {
+  height: 50px;
+  width: auto;
+}
+
+.contact-form.standard-form {
+  background: #f0f0f0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.contact-form__title {
+  margin: 0 0 20px;
+  font-family: Roboto, 'Gilroy', sans-serif;
+  font-size: 40px;
+  font-weight: 100;
+  line-height: 1.2;
+  color: #000;
+}
+
+.contact-form .custom-field {
+  margin-bottom: 30px;
+}
+
+.contact-form .custom-field .field-label {
+  display: inline-block;
+  margin-bottom: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #333;
+}
+
+.contact-form .custom-field.required .field-label {
+  font-weight: 700;
+}
+
+.contact-form .custom-field .required-sign {
+  display: none;
+  color: red;
+  padding-left: 5px;
+}
+
+.contact-form .custom-field.required .required-sign {
+  display: inline;
+}
+
+.contact-form .field-input-block {
+  margin-top: 0;
+}
+
+.contact-form .form-control {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  height: 34px;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: Roboto, 'Gilroy', sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+  color: #555;
+  background-color: #fff;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+}
+
+.contact-form input.form-field-email {
+  background: #fff url(https://usmanovafit.gymteam.ru/cms/img/welcome-icons.png) no-repeat 9px 9px;
+  padding-left: 35px;
+}
+
+.contact-form input.form-field-full_name {
+  background: #fff url(https://usmanovafit.gymteam.ru/cms/img/welcome-icons.png) no-repeat 9px -111px;
+  padding-left: 35px;
+}
+
+.contact-form .form-control:focus {
+  outline: none;
+  border-color: #66afe9;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+}
+
+.contact-textarea {
+  height: auto;
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-buttons {
+  margin: 0 0 6px;
+}
+
+.contact-form .btn.btn--contact {
+  display: inline-block;
+  width: auto;
+  min-height: auto;
+  padding: 6px 12px;
+  border: 1px solid #4cae4c;
+  border-radius: 4px;
+  background: #5cb85c;
+  color: #fff;
+  font-family: Roboto, 'Gilroy', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.42857143;
+  letter-spacing: 0;
+  text-transform: none;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: none;
+  user-select: none;
+  touch-action: manipulation;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.contact-form .btn.btn--contact:hover {
+  background: #449d44;
+  border-color: #398439;
+  color: #fff;
+}
+
+.contact-form .btn.btn--contact:active {
+  transform: none;
+}
+
+.global-confirm-checkbox-block {
+  text-align: left;
+  font-size: 14px;
+  padding: 6px 0;
+  overflow: hidden;
+}
+
+.global-confirm-checkbox-block label {
+  display: block;
+  margin: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.global-confirm-checkbox-block input {
+  width: auto;
+  float: left;
+  margin: 3px 0 0;
+}
+
+.global-confirm-checkbox-block .checkbox-text {
+  margin-left: 20px;
+  display: block;
+  line-height: 1.4;
+  color: #333;
+}
+
+.contact-form__thanks {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+}
+
+.f-input--error,
+.contact-form .form-control.f-input--error {
+  border-color: #e74c3c !important;
+}
+
+@media (max-width: 767px) {
+  .contact-logo {
+    top: 12px;
+    left: 12px;
+  }
+
+  .contact-logo img {
+    height: 40px;
+  }
+
+  .contact-page {
+    padding-top: 64px;
+  }
+
+  .contact-widgets__item {
+    width: 44px;
+    height: 44px;
+  }
+
+  .contact-widgets__item img {
+    width: 24px;
+    height: 24px;
+  }
+}

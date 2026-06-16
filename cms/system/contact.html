@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обратная связь</title>
+  <link rel="stylesheet" href="../../css/grid.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/legal.css">
+  <link rel="icon" href="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/240/h/fb783df3c47bb9bdf8432ac158d24131.png">
+</head>
+<body class="legal-page contact-page-body">
+  <main class="legal-main contact-main">
+    <a href="../../index.html" class="contact-logo logo-link">
+      <img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/215e0d34974329c1d0d8e8963794adc6.jpg/s/x50/a/934144/sc/63" alt="Катя Усманова">
+    </a>
+
+    <section class="contact-page section">
+      <div class="container main-page-container">
+        <form class="contact-form standard-form container-center" id="contactForm" novalidate>
+          <div class="contact-form__before" id="contactBefore">
+            <h2 class="contact-form__title">Обратная связь</h2>
+            <div class="form-field form-field-email custom-field required">
+              <label class="field-label"><span class="label-value">Ваш эл. адрес</span><span class="required-sign">*</span></label>
+              <div class="field-input-block">
+                <input type="email" class="form-control form-field-email" name="email" placeholder="Введите эл. адрес, на который мы пришлем ответ" required>
+              </div>
+            </div>
+            <div class="form-field form-field-full_name custom-field">
+              <label class="field-label"><span class="label-value">Ваше имя</span></label>
+              <div class="field-input-block">
+                <input type="text" class="form-control form-field-full_name" name="full_name" placeholder="Введите ваше имя">
+              </div>
+            </div>
+            <div class="form-field form-field-text custom-field required">
+              <label class="field-label"><span class="label-value">Текст сообщения</span><span class="required-sign">*</span></label>
+              <div class="field-input-block">
+                <textarea class="form-control form-field-text contact-textarea" name="text" rows="7" placeholder="Оставьте свое сообщение для администрации" required></textarea>
+              </div>
+            </div>
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-success btn--contact">Отправить сообщение</button>
+            </div>
+            <div class="global-confirm-checkbox-block confirm-mailing-checkbox">
+              <label>
+                <input type="checkbox" checked name="confirmMailingCheckbox">
+                <span class="checkbox-text">Я согласен на получение информационных и маркетинговых рассылок (вы в любой момент можете отказаться от получения писем в личном кабинете)</span>
+              </label>
+            </div>
+          </div>
+          <div class="contact-form__after" id="contactAfter" hidden>
+            <h2 class="contact-form__title">Спасибо</h2>
+            <p class="contact-form__thanks">Ваше сообщение отправлено</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <aside class="contact-widgets" aria-label="Служба поддержки">
+    <a href="https://t.me/UsmanovaSport_bot" target="_blank" rel="noreferrer" class="contact-widgets__item" aria-label="Telegram">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/91/h/8fec80b0270502eee473a97d551b0561.svg" alt="">
+    </a>
+    <a href="https://vk.ru/usmanovateam" target="_blank" rel="noreferrer" class="contact-widgets__item" aria-label="VK">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/200/h/c25f8ab693de5b24cfd8c069917051b5.svg" alt="">
+    </a>
+    <a href="mailto:help@usmanovasport.ru" class="contact-widgets__item" aria-label="Email">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/314/h/162edcaeb5a552d600eb62fbc50e622c.svg" alt="">
+    </a>
+    <a href="https://max.ru/id7734434533_1_bot" target="_blank" rel="noreferrer" class="contact-widgets__item" aria-label="MAX">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/140/h/2e4566e258654949d8dff68c39757fcb.png" alt="">
+    </a>
+  </aside>
+
+  <div class="cookie-banner" id="cookieBanner" hidden>
+    <p>Мы используем cookie-файлы. Это нужно для лучшей работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с этим.</p>
+    <button type="button" class="btn btn--sm cookie-ok" id="cookieOk" onclick="acceptCookies()">Ok</button>
+  </div>
+  <script src="../../js/cookie.js"></script>
+
+  <script src="../../js/contact.js"></script>
+</body>
+</html>
