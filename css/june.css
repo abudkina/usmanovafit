@@ -1015,6 +1015,24 @@ html:has(.june-page) {
   text-decoration: none;
 }
 
+.footer .social-links--footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  justify-content: flex-start;
+}
+
+.footer .social-links--footer img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;
+}
+
+body.has-cookie .footer-wrap {
+  padding-bottom: 72px;
+}
+
 /* Sticky bar */
 .sticky-bar {
   position: fixed;

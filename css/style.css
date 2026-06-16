@@ -1169,6 +1169,10 @@ p strong {
   display: block;
 }
 
+body.has-cookie .footer-wrap {
+  padding-bottom: 72px;
+}
+
 /* Cookie */
 .cookie-banner {
   position: fixed;
